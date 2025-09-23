@@ -1,15 +1,15 @@
 package com.sudhir.paypalUser.model;
 
 import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.Builder;
-import lombok.NoArgsConstructor;
+import lombok.*;
 
 @Entity
 @Table(name = "app_user")
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
+@Getter
+@Setter
 public class UserModel {
 
     @Id
@@ -19,4 +19,5 @@ public class UserModel {
     @Column(unique = true)
     private String email;
     private String password;
+    private String role;
 }
